@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+    
+</head>
+
+<body>
+    <header id="header">
+        <nav class="nav">
+                <h2 id="logo"  ><a href="#contact">Hiwe Ai</a></h2>
+
+            <ul class="links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing </a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact Us</a>
+       
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+
+        <section class="heroSection" id="hero">
+            <div class="label"><h4>The best Image generation You can get</h4></div>
+            <h1 class="title">Create ,restyle,and <br>describe any image</h1>
+            <div class="heroimage"><img src="./image 1 (1).png" alt="" srcset=""></div>
+        <div class="silver" ></div>   
+        </section>
+      <section class="feature" id="features">
+  <div class="feature-container">
+    <!-- Section Header -->
+    <div class="feature-header">
+      <span class="feature-badge">Core Features</span>
+      <h2 class="heading">Create and <span class="text-gradient">restyle</span> anything you imagine</h2>
+      <p class="paragraph">
+        Transform any text idea into high-resolution art, restyle existing photos in seconds, and bring your visual concepts to life.
+      </p>
+    </div>
+
+    <!-- Interactive Showcase Card -->
+    <div class="showcase-card">
+      <div class="showcase-controls">
+        <div class="window-dots" aria-hidden="true">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+
+        <span class="control-label">Try a prompt</span>
+
+        <!-- Prompt Input Bar -->
+        <div class="chat">
+        
+          <span class="chat-prompt">Make me green robin</span>
+          <button type="button" class="chat-btn">Generate</button>
+        </div>
+
+        <!-- Style Chips -->
+        <div class="style-pills">
+          <span class="pill active">Realistic</span>
+          <span class="pill">3D Voxel</span>
+          <span class="pill">Anime</span>
+          <span class="pill">Watercolor</span>
+        </div>
+
+        <p class="control-hint">
+          Generated in <strong>1.8s</strong> &bull; 4K ready &bull; Full commercial rights
+        </p>
+      </div>
+
+      <!-- Output Image Preview -->
+      <div class="showcase-preview">
+        <div class="image-frame">
+          <img
+            class="green"
+            src="./Gemini_Generated_Image_kb3o63kb3o63kb3o.jpeg"
+            alt="AI generated green robin perched on a mossy branch"
+          />
+          <span class="image-tag">HiweAI Output</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Supporting Feature Cards -->
+    <div class="feature-grid">
+      <article class="mini-card">
+        <h3>Instant Style Transfer</h3>
+        <p>Upload any photo and restyle it into anime, 3D voxel, watercolor, or cinematic art with one click.</p>
+      </article>
+
+      <article class="mini-card">
+        <h3>Smart Prompt &amp; Describe</h3>
+        <p>Turn short ideas into rich, detailed scenes—or extract clear text descriptions from any image.</p>
+      </article>
+
+      <article class="mini-card">
+        <h3>4K Upscale &amp; Brand Kits</h3>
+        <p>Export crisp, high-resolution visuals tailored to your brand colors, fonts, and team workflows.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="pricing" id="pricing">
+  <div class="pricing-container">
+    <!-- Section Header -->
+    <div class="pricing-header">
+      <span class="pricing-badge">Pricing Plans</span>
+      <h2 class="pricing-heading">
+        Simple, transparent pricing for <span class="text-gradient">teams &amp; creators</span>
+      </h2>
+      <p class="pricing-subtitle">
+        Start creating for free, then upgrade as your visual workflows grow with HiweAI.
+      </p>
+
+      <!-- Billing Toggle UI (CSS-only visual pill) -->
+      <div class="billing-toggle" role="group" aria-label="Billing frequency">
+        <span class="billing-option active">Monthly</span>
+        <span class="billing-option">Annual <span class="save-tag">Save 20%</span></span>
+      </div>
+    </div>
+
+    <!-- Pricing Cards Grid -->
+    <div class="pricing-grid">
+      <!-- Free Plan -->
+      <article class="plan-card">
+        <div class="plan-top">
+          <h3 class="plan-name">Free</h3>
+          <p class="plan-desc">Get started and explore the power of HiweAI.</p>
+          <div class="plan-price">
+            <span class="amount">$0</span>
+            <span class="period">/ month</span>
+          </div>
+          <a href="#signup" class="plan-btn btn-outline">Get Started</a>
+        </div>
+
+        <ul class="plan-features">
+          <li>1,000 AI generations / mo</li>
+          <li>Standard processing speed</li>
+          <li>Basic style presets &amp; tools</li>
+          <li>Community support</li>
+          <li>1 user seat included</li>
+        </ul>
+      </article>
+
+      <!-- Pro Plan (Highlighted) -->
+      <article class="plan-card plan-popular">
+        <span class="popular-badge">Most Popular</span>
+        <div class="plan-top">
+          <h3 class="plan-name">Pro</h3>
+          <p class="plan-desc">Supercharge your workflow with advanced AI restyling &amp; 4K exports.</p>
+          <div class="plan-price">
+            <span class="amount">$29</span>
+            <span class="period">/ month</span>
+          </div>
+          <a href="#trial" class="plan-btn btn-primary">Start 14-Day Free Trial</a>
+        </div>
+
+        <ul class="plan-features">
+          <li>Unlimited AI generations</li>
+          <li>Priority fast processing</li>
+          <li>All styles (3D Voxel, Anime, Watercolor)</li>
+          <li>4K resolution upscaling</li>
+          <li>Custom brand kits &amp; colors</li>
+          <li>Priority email support</li>
+          <li>Up to 5 team seats</li>
+        </ul>
+      </article>
+
+      <!-- Premium Plan -->
+      <article class="plan-card">
+        <div class="plan-top">
+          <h3 class="plan-name">Premium</h3>
+          <p class="plan-desc">For growing studios, agencies, and enterprise-grade scale.</p>
+          <div class="plan-price">
+            <span class="amount">$79</span>
+            <span class="period">/ month</span>
+          </div>
+          <a href="#premium" class="plan-btn btn-dark">Upgrade to Premium</a>
+        </div>
+
+        <ul class="plan-features">
+          <li>Everything in Pro, plus:</li>
+          <li>Dedicated custom AI style fine-tuning</li>
+          <li>Ultra-fast dedicated GPU compute</li>
+          <li>REST API &amp; webhook access</li>
+          <li>Advanced team roles &amp; permissions</li>
+          <li>24/7 dedicated account manager</li>
+          <li>Unlimited team seats</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="testimonials">
+  <div>
+    <p>Testimonials</p>
+    <h2>What users say about HiweAI</h2>
+    <p>Notes from creators, designers, and teams using the tool each week.</p>
+  </div>
+
+  <div class="carousel">
+    <div class="track">
+      <!-- Set 1 -->
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>"Restyling product photos used to take half a day. With HiweAI I test three directions in ten minutes."</p>
+        <p><strong>Dawit Tadesse</strong> — Studio owner</p>
+      </article>
+
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>"The prompt tool turns rough notes into clear visual ideas without overcomplicating the screen."</p>
+        <p><strong>Hannah Bekele</strong> — Independent illustrator</p>
+      </article>
+
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>"Keeping a consistent look across our campaign images is finally straightforward for a small team."</p>
+        <p><strong>Samuel Kebede</strong> — Marketing lead</p>
+      </article>
+
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>"We generate clean mockups in seconds and export high-resolution files straight into our workflow."</p>
+        <p><strong>Meron Alemu</strong> — Product designer</p>
+      </article>
+
+      <!-- Duplicate Set (Required for seamless infinite loop) -->
+      <article class="card" aria-hidden="true">
+        <div class="stars">★★★★★</div>
+        <p>"Restyling product photos used to take half a day. With HiweAI I test three directions in ten minutes."</p>
+        <p><strong>Dawit Tadesse</strong> — Studio owner</p>
+      </article>
+
+      <article class="card" aria-hidden="true">
+        <div class="stars">★★★★★</div>
+        <p>"The prompt tool turns rough notes into clear visual ideas without overcomplicating the screen."</p>
+        <p><strong>Hannah Bekele</strong> — Independent illustrator</p>
+      </article>
+
+      <article class="card" aria-hidden="true">
+        <div class="stars">★★★★★</div>
+        <p>"Keeping a consistent look across our campaign images is finally straightforward for a small team."</p>
+        <p><strong>Samuel Kebede</strong> — Marketing lead</p>
+      </article>
+
+      <article class="card" aria-hidden="true">
+        <div class="stars">★★★★★</div>
+        <p>"We generate clean mockups in seconds and export high-resolution files straight into our workflow."</p>
+        <p><strong>Meron Alemu</strong> — Product designer</p>
+      </article>
+    </div>
+  </div>
+</section>
+    </main>
+
+    <footer>
+  <div class="footer-top" id="contact">
+    <div>
+      <strong>HiweAI</strong>
+      <p>Create, restyle, and describe any image.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 HiweAI. All rights reserved.</p>
+    <p>PhoneNumber:Demo</p>
+    <div>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+    </div>
+  </div>
+</footer>
+    
+
+</body>
+
+</html>
